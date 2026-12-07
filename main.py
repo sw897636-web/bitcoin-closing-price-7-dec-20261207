@@ -12,8 +12,8 @@ import os
 
 ENTRY = (
     "Bitcoin closes 7 December at $48,650. "
-    "After the +11% surge, dip buyers defend the $48,500 breakout "
-    "level and keep the close just above it."
+    "Dip buyers defend $48,500 support, capping the post-surge "
+    "hourly range whose high sets the close."
 )
 
 

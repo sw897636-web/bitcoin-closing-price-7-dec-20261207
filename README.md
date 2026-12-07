@@ -8,9 +8,9 @@ Entry for the [Bitcoin Closing Price on 7 December](https://make.fun/bounty/u-sh
 
 ## The entry
 
-> Bitcoin closes 7 December at $48,650. After the +11% surge, dip buyers defend the $48,500 breakout level and keep the close just above it.
+> Bitcoin closes 7 December at $48,650. Dip buyers defend $48,500 support, capping the post-surge hourly range whose high sets the close.
 
-(138 characters: one exact Binance BTC/USDT daily-close price for 7 December 2026, plus one sentence of reasoning naming the level and flow behind it.)
+(135 characters: one exact Binance BTC/USDT daily-close price for 7 December 2026, plus one sentence of reasoning naming the level and flow behind it.)
 
 ## How it was priced
 
